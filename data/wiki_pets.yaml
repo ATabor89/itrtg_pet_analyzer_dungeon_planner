@@ -621,7 +621,7 @@
     material: 500 Special Wood
     other: Have finished at least 2 UACs, give it 200 God Power
   campaign_bonus:
-    raw: Turtle has a 25% penalty in 1 hour campaigns. Turtle has a 25% bonus in 12 hour campaigns.
+    raw: Turtle has a 25% penalty in 1 hour campaigns. Turtle has a 25% bonus in 12+ hour campaigns.
 - name: Afky Clone
   wiki_url: https://itrtg.wiki.gg/wiki/Afky_Clone
   element: Neutral
